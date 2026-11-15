@@ -1,0 +1,20 @@
+QASIM MUSTANSAR — PORTFOLIO
+
+1. Extract this ZIP.
+2. Open the portfolio folder in Visual Studio Code.
+3. Open index.html with Live Server.
+
+CUSTOMIZATION
+Edit js/data.js to add your email, GitHub and LinkedIn URLs, actual dates, and asset paths.
+
+ASSETS
+- assets/images/profile.jpg: add your profile photo.
+- assets/resume/Qasim_Mustansar_CV.pdf: add your latest CV.
+- assets/projects/: add real project screenshots.
+- assets/certificates/: add certificate images.
+
+The contact form validates input. To send messages, configure contact.formEndpoint in js/data.js, or add your email to enable the prefilled email-app fallback.
+
+TransitGuard AI and the RAG application are marked In Development. Keep their status and descriptions accurate.
+
+Built with HTML, CSS and vanilla JavaScript. No npm installation or build command is required. Internet access is used for Google Fonts and technology logos.
